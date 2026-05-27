@@ -217,3 +217,11 @@ if __name__ == '__main__':
             start_bot_polling_loop()
         except Exception as e:
             time.sleep(5)
+import os
+
+# ... your other code ...
+
+if __name__ == '__main__':
+    # This tells your app to use the port Render provides, or 5000 if it's missing
+    port = int(os.environ.get('PORT', 5000))
+    app.run(host='0.0.0.0', port=port)
